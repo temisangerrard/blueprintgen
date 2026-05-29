@@ -1,0 +1,105 @@
+{
+  "scenarios": [
+    [
+      "Mackerel (fresh)",
+      "Rice (white, long-grain)",
+      "Tomato paste"
+    ],
+    [
+      "Coconut oil",
+      "Tuna (canned in water)",
+      "Yam (white)"
+    ],
+    [
+      "Bread (whole wheat)",
+      "Chili sauce (sriracha)",
+      "Mackerel (fresh)"
+    ],
+    [
+      "Butter",
+      "Eggs",
+      "Oats (rolled)"
+    ],
+    [
+      "Chicken thigh (skinless, boneless)",
+      "Olive oil",
+      "Rice (white, long-grain)"
+    ],
+    [
+      "Chili sauce (sriracha)",
+      "Ground turkey (lean)",
+      "Yam (white)"
+    ],
+    [
+      "Chicken breast (skinless)",
+      "Couscous",
+      "Soy sauce"
+    ],
+    [
+      "Potatoes (white)",
+      "Sardines (canned)",
+      "Soy sauce"
+    ],
+    [
+      "Oats (rolled)",
+      "Salmon fillet",
+      "Tomato paste"
+    ],
+    [
+      "Cassava",
+      "Chicken breast (skinless)",
+      "Coconut oil"
+    ],
+    [
+      "Ground beef (lean)",
+      "Plantain (unripe)",
+      "Tomato paste"
+    ],
+    [
+      "Peanut butter (unsweetened)",
+      "Tilapia (whole)",
+      "Yam (white)"
+    ],
+    [
+      "Butter",
+      "Mackerel (fresh)",
+      "Rice (brown)"
+    ],
+    [
+      "Mackerel (fresh)",
+      "Peanut butter (unsweetened)",
+      "Plantain (unripe)"
+    ],
+    [
+      "Cassava",
+      "Cod fillet",
+      "Palm oil"
+    ],
+    [
+      "Couscous",
+      "Olive oil",
+      "Salmon fillet"
+    ],
+    [
+      "Chickpeas (canned)",
+      "Chili sauce (sriracha)",
+      "Rice (brown)"
+    ],
+    [
+      "Fish sauce",
+      "Shrimp (peeled)",
+      "Udon noodles"
+    ],
+    [
+      "Black beans (canned)",
+      "Oats (rolled)",
+      "Soy sauce"
+    ],
+    [
+      "Eggs",
+      "Rice (white, long-grain)",
+      "Soy sauce"
+    ]
+  ],
+  "_note": "20 representative pantry scenarios (3-6 ingredients each). Full 50-scenario set will be added."
+}

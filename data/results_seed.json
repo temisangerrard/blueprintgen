@@ -1,0 +1,852 @@
+{
+  "scenarios": [
+    [
+      "Mackerel (fresh)",
+      "Rice (white, long-grain)",
+      "Tomato paste"
+    ],
+    [
+      "Coconut oil",
+      "Tuna (canned in water)",
+      "Yam (white)"
+    ],
+    [
+      "Bread (whole wheat)",
+      "Chili sauce (sriracha)",
+      "Mackerel (fresh)"
+    ],
+    [
+      "Butter",
+      "Eggs",
+      "Oats (rolled)"
+    ],
+    [
+      "Chicken thigh (skinless, boneless)",
+      "Olive oil",
+      "Rice (white, long-grain)"
+    ],
+    [
+      "Chili sauce (sriracha)",
+      "Ground turkey (lean)",
+      "Yam (white)"
+    ],
+    [
+      "Chicken breast (skinless)",
+      "Couscous",
+      "Soy sauce"
+    ],
+    [
+      "Potatoes (white)",
+      "Sardines (canned)",
+      "Soy sauce"
+    ],
+    [
+      "Oats (rolled)",
+      "Salmon fillet",
+      "Tomato paste"
+    ],
+    [
+      "Cassava",
+      "Chicken breast (skinless)",
+      "Coconut oil"
+    ],
+    [
+      "Ground beef (lean)",
+      "Plantain (unripe)",
+      "Tomato paste"
+    ],
+    [
+      "Peanut butter (unsweetened)",
+      "Tilapia (whole)",
+      "Yam (white)"
+    ],
+    [
+      "Butter",
+      "Mackerel (fresh)",
+      "Rice (brown)"
+    ],
+    [
+      "Mackerel (fresh)",
+      "Peanut butter (unsweetened)",
+      "Plantain (unripe)"
+    ],
+    [
+      "Cassava",
+      "Cod fillet",
+      "Palm oil"
+    ],
+    [
+      "Couscous",
+      "Olive oil",
+      "Salmon fillet"
+    ],
+    [
+      "Chickpeas (canned)",
+      "Chili sauce (sriracha)",
+      "Rice (brown)"
+    ],
+    [
+      "Fish sauce",
+      "Shrimp (peeled)",
+      "Udon noodles"
+    ],
+    [
+      "Black beans (canned)",
+      "Oats (rolled)",
+      "Soy sauce"
+    ],
+    [
+      "Eggs",
+      "Rice (white, long-grain)",
+      "Soy sauce"
+    ]
+  ],
+  "results": [
+    {
+      "method": "direct",
+      "scenario": 0,
+      "hallucinations": [
+        "salt",
+        "broth"
+      ],
+      "hallucination_count": 2
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 0,
+      "hallucinations": [
+        "salt"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "schema",
+      "scenario": 0,
+      "status": "parsed",
+      "hallucinations": [
+        "salt"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 0,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "olive oil",
+        "garlic",
+        "lemon",
+        "salt",
+        "pepper",
+        "parsley",
+        "cumin",
+        "paprika",
+        "cilantro",
+        "broth"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 0,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "direct",
+      "scenario": 1,
+      "hallucinations": [
+        "salt",
+        "cream"
+      ],
+      "hallucination_count": 2
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 1,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "schema",
+      "scenario": 1,
+      "status": "parsed",
+      "hallucinations": [
+        "salt"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 1,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "lime",
+        "salt",
+        "pepper",
+        "cilantro"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 1,
+      "hallucinations": [
+        "sugar"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "direct",
+      "scenario": 2,
+      "hallucinations": [
+        "butter"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 2,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "schema",
+      "scenario": 2,
+      "status": "parsed",
+      "hallucinations": [
+        "olive oil",
+        "salt"
+      ],
+      "hallucination_count": 2
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 2,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "avocado",
+        "garlic",
+        "lemon",
+        "salt",
+        "ginger",
+        "sesame seeds",
+        "vinegar",
+        "honey"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 2,
+      "hallucinations": [
+        "sugar"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "direct",
+      "scenario": 3,
+      "hallucinations": [
+        "salt",
+        "flour",
+        "milk"
+      ],
+      "hallucination_count": 3
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 3,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "schema",
+      "scenario": 3,
+      "status": "parsed",
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 3,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "salt",
+        "milk"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 3,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "direct",
+      "scenario": 4,
+      "hallucinations": [
+        "salt"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 4,
+      "hallucinations": [
+        "butter",
+        "salt",
+        "pepper",
+        "broth"
+      ],
+      "hallucination_count": 4
+    },
+    {
+      "method": "schema",
+      "scenario": 4,
+      "status": "parsed",
+      "hallucinations": [
+        "salt"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 4,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "garlic",
+        "salt",
+        "pepper",
+        "thyme",
+        "paprika",
+        "broth"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 4,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "direct",
+      "scenario": 5,
+      "hallucinations": [
+        "broth"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 5,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "schema",
+      "scenario": 5,
+      "status": "parsed",
+      "hallucinations": [
+        "avocado",
+        "salt",
+        "pepper"
+      ],
+      "hallucination_count": 3
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 5,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "avocado",
+        "garlic",
+        "salt",
+        "pepper",
+        "ginger",
+        "sesame seeds",
+        "vinegar",
+        "honey"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 5,
+      "hallucinations": [
+        "sugar"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "direct",
+      "scenario": 6,
+      "hallucinations": [
+        "salt",
+        "broth"
+      ],
+      "hallucination_count": 2
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 6,
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "schema",
+      "scenario": 6,
+      "status": "parsed",
+      "hallucinations": [
+        "sesame seeds"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 6,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "olive oil",
+        "garlic",
+        "lemon",
+        "salt",
+        "pepper",
+        "parsley",
+        "garlic powder",
+        "cilantro",
+        "broth"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 6,
+      "hallucinations": [
+        "broth"
+      ],
+      "hallucination_count": 1
+    },
+    {
+      "method": "direct",
+      "scenario": 7,
+      "hallucinations": [
+        "butter",
+        "garlic",
+        "salt",
+        "pepper",
+        "milk"
+      ],
+      "hallucination_count": 5
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 7,
+      "hallucinations": [
+        "butter",
+        "salt"
+      ],
+      "hallucination_count": 2
+    },
+    {
+      "method": "schema",
+      "scenario": 7,
+      "status": "parsed",
+      "hallucinations": [],
+      "hallucination_count": 0
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 7,
+      "status": "repaired",
+      "hallucinations_initial": [
+        "olive oil",
+        "garlic",
+        "salt",
+        "pepper",
+        "parsley"
+      ],
+      "hallucinations_after_repair": [],
+      "repaired": true
+    },
+    {
+      "method": "blueprint",
+      "scenario": 7,
+      "hallucinations": [
+        "salt",
+        "sugar"
+      ],
+      "hallucination_count": 2
+    },
+    {
+      "method": "direct",
+      "scenario": 8,
+      "status": "error",
+      "error": "The read operation timed out"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 8,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 8,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 8,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 8,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 9,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 9,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 9,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 9,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 9,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 10,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 10,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 10,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 10,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 10,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 11,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 11,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 11,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 11,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 11,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 12,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 12,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 12,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 12,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 12,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 13,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 13,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 13,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 13,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 13,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 14,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 14,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 14,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 14,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 14,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 15,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 15,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 15,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 15,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 15,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 16,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 16,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 16,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 16,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 16,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 17,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 17,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 17,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 17,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 17,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 18,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 18,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 18,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 18,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 18,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "direct",
+      "scenario": 19,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "stronger_direct",
+      "scenario": 19,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "schema",
+      "scenario": 19,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "gen_validate",
+      "scenario": 19,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "method": "blueprint",
+      "scenario": 19,
+      "status": "error",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    }
+  ],
+  "_note": "SEED DATA: 20 representative scenarios. Paper reports 50-scenario evaluation. Full evaluation results will be updated before public announcement. Do not cite these numbers as final."
+}
